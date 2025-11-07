@@ -45,6 +45,9 @@ logs/
 *.json
 data/
 
+# Exclude production_ready data from ignore
+!production_ready/strategy/data/
+
 # Environment variables
 .env
 .env.local
@@ -62,6 +65,9 @@ test_*.py
 *_old.py
 *_debug.py
 *_dev.py
+
+# Exclude production_ready test files from ignore
+!production_ready/tests/test_*.py
 
 # Analysis files
 *.png
